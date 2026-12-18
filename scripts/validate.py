@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 LANGS = ("ka", "en", "it")
 EXTRA_LANGS = ("ru",)  # announced in README; tolerated, not required
-EVENT_TYPES = {"new", "world", "revival", "run", "cpremiere"}
+EVENT_TYPES = {"new", "world", "revival", "run", "cpremiere", "concert"}
 VOICES = {"soprano", "mezzo", "contralto", "tenor", "baritone", "bass"}
 ERAS = {"historic", "contemporary"}
 GENRES = {"opera", "ballet"}

@@ -68,6 +68,11 @@
    "c": "ny",
    "w": "Metropolitan_Opera"
   },
+  "car": {
+   "n": "Carnegie Hall",
+   "c": "ny",
+   "w": "Carnegie_Hall"
+  },
   "roh": {
    "n": "Royal Opera House",
    "c": "ldn",
@@ -684,9 +689,99 @@
     "v": "official",
     "d": "2026-10-20"
    }
+  },
+  {
+   "id": "car-tos",
+   "s": "2026-11-13",
+   "e": "2026-11-15",
+   "h": "car",
+   "ty": "concert",
+   "t": "Tosca",
+   "c": "Puccini",
+   "u": "https://www.carnegiehall.org/Calendar/2026/11/13/New-York-Philharmonic-0730PM",
+   "n": {
+    "en": "Opera in concert, 13 and 15 Nov. Gustavo Dudamel conducts the New York Philharmonic; Marina Rebeka (Tosca), Jonas Kaufmann (Cavaradossi), Ludovic Tézier (Scarpia).",
+    "it": "Opera in forma di concerto, 13 e 15 nov. Gustavo Dudamel dirige la New York Philharmonic; Marina Rebeka (Tosca), Jonas Kaufmann (Cavaradossi), Ludovic Tézier (Scarpia).",
+    "ka": "ოპერა საკონცერტო შესრულებით, 13 და 15 ნოემბერი. ნიუ-იორკის ფილარმონიის ორკესტრს დირიჟორობს გუსტავო დუდამელი; მარინა რებეკა (ტოსკა), იონას კაუფმანი (კავარადოსი), ლუდოვიკ ტეზიე (სკარპია)."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-nino",
+   "s": "2027-02-10",
+   "e": "2027-02-10",
+   "h": "car",
+   "ty": "concert",
+   "t": "Nino Surguladze & Jonathan Tetelman",
+   "c": "Valentine's Gala",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
+   "n": {
+    "en": "Opera arias at Stern Auditorium / Perelman Stage, 8 pm. Nino Surguladze (mezzo-soprano), Jonathan Tetelman (tenor), members of the Chamber Orchestra of New York; conductor Constantine Orbelian. Presented by EMOLAS Corporation.",
+    "it": "Arie d'opera allo Stern Auditorium / Perelman Stage, ore 20. Nino Surguladze (mezzosoprano), Jonathan Tetelman (tenore), membri della Chamber Orchestra of New York; direttore Constantine Orbelian. Organizza EMOLAS Corporation.",
+    "ka": "საოპერო არიები, Stern Auditorium / Perelman Stage, 20:00. ნინო სურგულაძე (მეცოსოპრანო), ჯონათან ტეტელმანი (ტენორი), ნიუ-იორკის კამერული ორკესტრის წევრები; დირიჟორი კონსტანტინე ორბელიანი. ორგანიზატორი EMOLAS Corporation."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-ring",
+   "s": "2027-03-18",
+   "e": "2027-03-23",
+   "h": "car",
+   "ty": "concert",
+   "t": "Der Ring des Nibelungen",
+   "c": "Wagner",
+   "u": "https://www.carnegiehall.org/Subscribe/Subscriptions/2026-2027/Wagners-Ring-Cycle-in-Concert",
+   "n": {
+    "en": "Opera in concert: Das Rheingold 18 Mar, Die Walküre 19 Mar, Siegfried 21 Mar, Götterdämmerung 23 Mar. Gianandrea Noseda conducts the Orchestra of the Zurich Opera House. The hall's first complete Ring in concert.",
+    "it": "Opera in forma di concerto: Das Rheingold 18 mar, Die Walküre 19 mar, Siegfried 21 mar, Götterdämmerung 23 mar. Gianandrea Noseda dirige l'Orchestra dell'Opera di Zurigo. Primo Ring completo in concerto nella storia della sala.",
+    "ka": "ოპერა საკონცერტო შესრულებით: „Das Rheingold“ 18 მარტს, „Die Walküre“ 19 მარტს, „Siegfried“ 21 მარტს, „Götterdämmerung“ 23 მარტს. ციურიხის ოპერის ორკესტრს დირიჟორობს ჯანანდრეა ნოზედა. დარბაზის ისტორიაში სრული „ბეჭედი“ საკონცერტო შესრულებით პირველად სრულდება."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-ale",
+   "s": "2027-05-02",
+   "e": "2027-05-02",
+   "h": "car",
+   "ty": "concert",
+   "t": "Alessandro",
+   "c": "Handel",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-English-Concert-0200PM",
+   "n": {
+    "en": "Opera in concert, 2 pm. The English Concert under Harry Bicket; Christophe Dumaux in the title role, with Xenia Puskarz Thomas (Rossane) and Joélle Harvey (Lisaura).",
+    "it": "Opera in forma di concerto, ore 14. The English Concert diretto da Harry Bicket; Christophe Dumaux nel ruolo del titolo, con Xenia Puskarz Thomas (Rossane) e Joélle Harvey (Lisaura).",
+    "ka": "ოპერა საკონცერტო შესრულებით, 14:00. ანსამბლი The English Concert, დირიჟორი ჰარი ბიკეტი; მთავარ პარტიაში კრისტოფ დიუმო, მონაწილეობენ ქსენია პუსკარზ თომასი (როსანე) და ჟოელ ჰარვი (ლიზაურა)."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
   }
  ],
  "news": [
+  {
+   "d": "2027-02-10",
+   "h": "car",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
+   "t": {
+    "en": "Nino Surguladze sings at Carnegie Hall on 10 February 2027 at 8 pm: a Valentine's Gala of opera arias with tenor Jonathan Tetelman and conductor Constantine Orbelian.",
+    "it": "Nino Surguladze canta alla Carnegie Hall il 10 febbraio 2027 alle ore 20: un gala di San Valentino con arie d'opera, insieme al tenore Jonathan Tetelman e al direttore Constantine Orbelian.",
+    "ka": "ნინო სურგულაძე კარნეგი ჰოლში 2027 წლის 10 თებერვალს, 20:00 საათზე იმღერებს. ვალენტინობის გალაკონცერტზე საოპერო არიებს მასთან ერთად ტენორი ჯონათან ტეტელმანი შეასრულებს, დირიჟორია კონსტანტინე ორბელიანი."
+   }
+  },
   {
    "d": "2026-04-22",
    "h": "eno",
@@ -1086,6 +1181,19 @@
    "ka": "ოფიციალურ ბიოგრაფიებში დასახელებული პარტიები: კარმენი, ამნერისი, მადალენა, დორაბელა, რომეო (Capuleti), ადალჯიზა, სანტუცა, სუძუკი, აძუჩენა, პრეციოზილა, მარფა (Káťa Kabanová), ეზიბაბა (Rusalka), ოლგა, ფენენა, იდამანტე. თეატრები: მეტროპოლიტენი, კოვენტ-გარდენი, პარიზის ოპერა, ტეატრო რეალი, ჩიკაგოს ლირიკული ოპერა, გლაინდბორნი, მარიინსკი, სან კარლო, ვერონას არენა."
   },
   "upcoming": [
+   {
+    "t": {
+     "en": "Valentine's Gala at Carnegie Hall, New York (Stern Auditorium / Perelman Stage), 10 February 2027, 8 pm: opera arias with tenor Jonathan Tetelman and members of the Chamber Orchestra of New York, conductor Constantine Orbelian.",
+     "it": "Gala di San Valentino alla Carnegie Hall di New York (Stern Auditorium / Perelman Stage), 10 febbraio 2027, ore 20: arie d'opera con il tenore Jonathan Tetelman e membri della Chamber Orchestra of New York, direttore Constantine Orbelian.",
+     "ka": "ვალენტინობის გალაკონცერტი კარნეგი ჰოლში, ნიუ-იორკი (Stern Auditorium / Perelman Stage), 2027 წლის 10 თებერვალი, 20:00: საოპერო არიები ტენორ ჯონათან ტეტელმანთან და ნიუ-იორკის კამერული ორკესტრის წევრებთან ერთად, დირიჟორი კონსტანტინე ორბელიანი."
+    },
+    "l": [
+     [
+      "Carnegie Hall",
+      "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM"
+     ]
+    ]
+   },
    {
     "t": {
      "en": "Santuzza (Cavalleria rusticana), Teatro Regio Torino. Listed as upcoming in her management biography; the Regio's published October–November cast lists other Santuzzas, so check dates before travelling.",
