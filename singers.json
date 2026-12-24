@@ -645,9 +645,9 @@
     "ka": "თბილისის ოპერის ლირიკულ-დრამატული სოპრანო, ცნობილი ეთერი, ტოსკა და სალომეა; სსრკ სახალხო არტისტი."
    },
    "img": {
-    "src": "https://dspace.nplg.gov.ge/bitstream/1234/144886/1/Vokalistebi-23.jpg",
-    "file": "https://dspace.nplg.gov.ge/handle/1234/144886",
-    "author": "National Library of Georgia · Collection: Mzia Japaridze",
+    "src": "images/tsisana-tatishvili.jpg",
+    "file": "https://artinfo.ge/tsisana-tatishvili-qarthveli-saopero-diva/",
+    "author": "Artinfo",
     "lic": "©",
     "alt": {
      "en": "Tsisana Tatishvili",
@@ -655,7 +655,9 @@
      "ka": "ცისანა ტატიშვილი"
     },
     "pos": "50% 18%",
-    "archive": true
+    "archive": true,
+    "w": 227,
+    "h": 312
    }
   },
   {
@@ -689,9 +691,9 @@
     "ka": "ხავერდოვანი ხმის ქართველი ბარიტონი, განთქმული კიაზო „დაისში“; თბილისის ოპერისა და მოსკოვის დიდი თეატრის (1944–1952) სოლისტი."
    },
    "img": {
-    "src": "https://dspace.nplg.gov.ge/bitstream/1234/209953/1/Saqartvelos_Parlamentis_Erovnuli_Biblioteka-15.jpg",
-    "file": "https://dspace.nplg.gov.ge/handle/1234/209953",
-    "author": "National Library of Georgia · Collection: Levan Taktakishvili",
+    "src": "images/david-gamrekeli.jpg",
+    "file": "https://www.georgianencyclopedia.ge/ka/form/24673",
+    "author": "ქართული ენციკლოპედია",
     "lic": "©",
     "alt": {
      "en": "David Gamrekeli",
@@ -699,7 +701,9 @@
      "ka": "დავით გამრეკელი"
     },
     "pos": "50% 18%",
-    "archive": true
+    "archive": true,
+    "w": 259,
+    "h": 194
    }
   },
   {
@@ -779,9 +783,9 @@
     "ka": "ქართველი ბარიტონი, ფრანსესკ ვინიასის კონკურსის გამარჯვებული (1991), ვერდის პარტიების შემსრულებელი Met-ში, ლა სკალასა და კოვენ-გარდენში."
    },
    "img": {
-    "src": "https://dspace.nplg.gov.ge/bitstream/1234/268344/1/lado-3.jpg",
-    "file": "https://dspace.nplg.gov.ge/handle/1234/268344",
-    "author": "National Library of Georgia · Collection: National Library of Georgia",
+    "src": "images/lado-ataneli.webp",
+    "file": "https://ramart.jegy.hu/person/ataneli-lado-5015?lang=en",
+    "author": "ramart.jegy.hu",
     "lic": "©",
     "alt": {
      "en": "Lado Ataneli",
@@ -789,7 +793,9 @@
      "ka": "ლადო ათანელი"
     },
     "pos": "50% 18%",
-    "archive": true
+    "archive": true,
+    "w": 250,
+    "h": 147
    }
   },
   {

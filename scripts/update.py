@@ -70,12 +70,14 @@ def main():
     except (OSError, ValueError):
         old = []
     seen = {i["link"]: i for i in old}
+    received = False
     for label, url, nino_only in FEEDS:
         try:
             got = parse_rss(fetch(url), label)
         except Exception as exc:  # network, parse, anything
             print(f"skip {label}: {exc}", file=sys.stderr)
             continue
+        received |= bool(got)
         for it in got:
             is_nino = bool(NINO_RE.search(it["title"]))
             if nino_only and not is_nino and label.startswith("Google News"):
@@ -83,6 +85,8 @@ def main():
                 continue
             it["nino"] = is_nino
             seen.setdefault(it["link"], it)
+    if not received:
+        raise RuntimeError("No feeds returned data. Keeping the last successful update.")
     items = sorted(seen.values(), key=lambda i: i.get("date", ""), reverse=True)[:MAX_ITEMS]
     today = datetime.now(timezone.utc).date().isoformat()
     feed_path.write_text(json.dumps({"updated": today, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")

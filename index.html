@@ -10,7 +10,7 @@
 <meta property="og:title" content="Opera Atlas"><meta property="og:description" content="საოპერო კალენდარი, პრემიერები და რეცენზიები წამყვანი თეატრებიდან, გვერდები თბილისის ოპერასა და ქართველ მეცოსოპრანო ნინო სურგულაძეზე."><meta property="og:locale" content="ka_GE">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%235a0f26'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23e9d08f'%3EO%3C/text%3E%3C/svg%3E">
-<script>window.__D=fetch("data.json").then(function(r){return r.json()});window.__F=fetch("feed.json").then(function(r){return r.json()}).catch(function(){return null});if(/^#st(\/|$)/.test(location.hash))window.__S=fetch("singers.json?v=portraits1").then(function(r){return r.ok?r.json():null}).catch(function(){return null});</script>
+<script>window.__D=fetch("data.json").then(function(r){return r.json()});window.__F=fetch("feed.json").then(function(r){return r.json()}).catch(function(){return null});if(/^#st(\/|$)/.test(location.hash))window.__S=fetch("singers.json?v=portraits2").then(function(r){return r.ok?r.json():null}).catch(function(){return null});</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -624,7 +624,7 @@ function stFetch(url,ok,bad){fetch(url).then(function(r){if(!r.ok)throw 0;return
 function stRefresh(){if(view==="st")render()}
 function stLoad(){
   if(!STD&&!STB.idx){STB.idx=1;var bad=function(){STB.idx=0;STB.err=1;stRefresh()},ok=function(d){STD=d;STB.idx=0;stRefresh()},pre=window.__S;window.__S=null;
-    if(pre)pre.then(function(d){if(d)ok(d);else stFetch("singers.json?v=portraits1",ok,bad)});else stFetch("singers.json?v=portraits1",ok,bad)}
+    if(pre)pre.then(function(d){if(d)ok(d);else stFetch("singers.json?v=portraits2",ok,bad)});else stFetch("singers.json?v=portraits2",ok,bad)}
   if(stSlug&&STP[stSlug]===undefined&&!STB[stSlug]){var sl=stSlug;STB[sl]=1;stFetch("singers/"+sl+".json",function(d){STP[sl]=d;STB[sl]=0;stRefresh()},function(){STP[sl]=false;STB[sl]=0;stRefresh()})}
 }
 function stNorm(x){return String(x||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
